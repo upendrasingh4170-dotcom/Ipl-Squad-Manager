@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IPL Squad Manager</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="logo">
+        <i class="fa-solid fa-trophy"></i>
+        <span>IPL <b>MANAGER</b></span>
+      </div>
+
+      <nav>
+        <a href="#" class="active">Dashboard</a>
+        <a href="#">Teams</a>
+        <a href="#">Players</a>
+        <a href="#">Saved XI</a>
+      </nav>
+
+      <div class="nav-right">
+        <span class="season">IPL 2026</span>
+        <i class="fa-solid fa-user-circle user-icon"></i>
+      </div>
+    </header>
+
+    <!-- MAIN CONTAINER -->
+    <main class="container">
+      <!-- PAGE HEADING -->
+      <section class="page-heading">
+        <div>
+          <p class="eyebrow">CRICKET TEAM MANAGEMENT</p>
+          <h1>IPL Squad Manager</h1>
+          <p class="subtitle">Build your ultimate Playing XI.</p>
+        </div>
+
+        <button class="save-btn">
+          <i class="fa-solid fa-floppy-disk"></i>
+          Save Team
+        </button>
+      </section>
+
+      <!-- TEAM SELECTION -->
+      <section class="team-section">
+        <div class="section-heading">
+          <h2>Select Your Team</h2>
+          <span>10 IPL Franchises</span>
+        </div>
+
+        <div class="teams-grid" id="teams-container">
+          <!-- Teams will load through JavaScript -->
+        </div>
+      </section>
+
+      <!-- SQUAD MANAGEMENT -->
+      <section class="squad-section">
+        <div class="section-heading">
+          <div>
+            <h2 id="selected-team-name">Select an IPL Team</h2>
+            <p class="subtitle">Manage your squad and create Playing XI</p>
+          </div>
+
+          <button class="reset-btn" id="reset-btn">
+            <i class="fa-solid fa-rotate-left"></i>
+            Reset
+          </button>
+        </div>
+
+        <!-- TWO COLUMN LAYOUT -->
+        <div class="squad-layout">
+          <!-- AVAILABLE PLAYERS -->
+          <div class="panel available-panel">
+            <div class="panel-heading">
+              <div>
+                <h3>Available Players</h3>
+                <p>Choose players for your team</p>
+              </div>
+
+              <span class="count" id="available-count">0</span>
+            </div>
+
+            <!-- SEARCH -->
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input
+                type="text"
+                id="player-search"
+                placeholder="Search players..."
+              />
+            </div>
+
+            <!-- FILTERS -->
+            <div class="filters" id="player-filters">
+              <button class="filter-btn active" data-filter="All">All</button>
+              <button class="filter-btn" data-filter="Batsman">Batsman</button>
+              <button class="filter-btn" data-filter="Bowler">Bowler</button>
+              <button class="filter-btn" data-filter="All-rounder">
+                All-rounder
+              </button>
+              <button class="filter-btn" data-filter="Wicketkeeper">WK</button>
+            </div>
+
+            <!-- PLAYER LIST -->
+            <div class="players-list" id="available-players">
+              <div class="empty-state">
+                <i class="fa-solid fa-users"></i>
+                <p>Select a team to view players</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- PLAYING XI -->
+          <div class="panel playing-panel">
+            <div class="panel-heading">
+              <div>
+                <h3>Playing XI</h3>
+                <p>Your selected starting eleven</p>
+              </div>
+
+              <span class="count selected-count" id="playing-count">
+                0 / 11
+              </span>
+            </div>
+
+            <!-- PLAYING XI PLAYER LIST -->
+            <div class="playing-list" id="playing-xi">
+              <div class="empty-state">
+                <i class="fa-solid fa-cricket-bat-ball"></i>
+                <p>Add players from the available list</p>
+              </div>
+            </div>
+
+            <!-- IMPACT PLAYER -->
+            <div class="impact-section">
+              <div class="impact-heading">
+                <div>
+                  <h3>
+                    <i class="fa-solid fa-bolt"></i>
+                    Impact Player
+                  </h3>
+                  <p>Choose your additional player</p>
+                </div>
+
+                <span class="impact-badge">1 SLOT</span>
+              </div>
+
+              <div id="impact-player" class="impact-player-card">
+                <div class="impact-empty">
+                  <i class="fa-solid fa-user-plus"></i>
+                  <span>Select Impact Player</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- TEAM ACTIONS -->
+            <div class="team-actions">
+              <button class="clear-btn" id="clear-btn">Clear XI</button>
+
+              <button class="save-btn" id="save-btn">
+                <i class="fa-solid fa-floppy-disk"></i>
+                Save Playing XI
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="saved-section">
+        <h2>Saved Lineups</h2>
+        <div id="saved-lineups" class="saved-lineups"></div>
+      </section>
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="players.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
