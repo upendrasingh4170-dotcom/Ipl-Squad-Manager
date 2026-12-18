@@ -8,14 +8,14 @@
 ================================= */
 
 :root {
-  --bg: #080d1b;
-  --panel: #111a30;
-  --card: #192641;
+  --bg: rgb(237, 194, 115);
+  --panel: #a72125;
+  --card: #5b5105;
   --border: #293957;
   --text: #f5f7ff;
   --muted: #98a7c2;
-  --primary: #ffbd35;
-  --purple: #9065ff;
+  --primary: #f0a819;
+  --purple: #21095e;
   --blue: #438cff;
   --green: #20d6a0;
   --red: #ff5876;
@@ -30,14 +30,10 @@
 body {
   font-family: "Inter", sans-serif;
   background:
-    radial-gradient(
-      ellipse at 10% 0%,
-      rgba(95, 65, 190, 0.17),
-      transparent 35%
-    ),
+    radial-gradient(ellipse at 10% 0%, rgba(29, 19, 61, 0.17), transparent 35%),
     radial-gradient(
       ellipse at 90% 15%,
-      rgba(35, 112, 220, 0.13),
+      rgba(34, 246, 30, 0.13),
       transparent 35%
     ),
     var(--bg);
@@ -73,7 +69,7 @@ a {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: rgba(13, 22, 42, 0.92);
+  background: rgba(28, 49, 95, 0.92);
   border-bottom: 1px solid var(--border);
   position: sticky;
   top: 0;
@@ -124,7 +120,7 @@ a {
 }
 
 .season {
-  background: rgba(255, 189, 53, 0.12);
+  background: rgba(241, 45, 78, 0.12);
   color: var(--primary);
   padding: 8px 14px;
   border: 1px solid rgba(255, 189, 53, 0.25);
@@ -208,7 +204,7 @@ a {
 
 .reset-btn {
   background: rgba(144, 101, 255, 0.15);
-  color: #c4b2ff;
+  color: #0c0523;
   border: 1px solid rgba(144, 101, 255, 0.35);
   padding: 10px 17px;
   border-radius: 8px;
@@ -252,7 +248,7 @@ a {
 }
 
 .team-card {
-  background: linear-gradient(145deg, #1b2945, #111b30);
+  background: linear-gradient(145deg, #992c20, #40641c);
   border: 1px solid var(--border);
   border-radius: 13px;
   padding: 21px 12px;
@@ -283,7 +279,7 @@ a {
 
 .team-card.active {
   border-color: var(--primary);
-  background: linear-gradient(145deg, #3b3040, #1d2942);
+  background: linear-gradient(145deg, #e2e658, #e08c2d);
   box-shadow: 0 0 20px rgba(255, 189, 53, 0.12);
 }
 
@@ -301,7 +297,7 @@ a {
 
 .team-card p {
   color: var(--muted);
-  font-size: 11px;
+  font-size: 15px;
 }
 
 /* =================================
@@ -320,7 +316,7 @@ a {
 }
 
 .panel {
-  background: linear-gradient(145deg, #131f38, #0e172b);
+  background: linear-gradient(145deg, #31511b, #0e172b);
   border: 1px solid var(--border);
   border-radius: 15px;
   padding: 20px;
@@ -376,7 +372,7 @@ a {
   display: flex;
   align-items: center;
   gap: 10px;
-  background: #0a1325;
+  background: #455575;
   border: 1px solid var(--border);
   border-radius: 9px;
   padding: 0 13px;
